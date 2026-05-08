@@ -1,0 +1,14 @@
+/home/multiplier/Workflow/remote gamepad/pc-server/build/CMakeFiles/gamepad_server.dir
+/home/multiplier/Workflow/remote gamepad/pc-server/build/CMakeFiles/edit_cache.dir
+/home/multiplier/Workflow/remote gamepad/pc-server/build/CMakeFiles/rebuild_cache.dir
+/home/multiplier/Workflow/remote gamepad/pc-server/build/CMakeFiles/list_install_components.dir
+/home/multiplier/Workflow/remote gamepad/pc-server/build/CMakeFiles/install.dir
+/home/multiplier/Workflow/remote gamepad/pc-server/build/CMakeFiles/install/local.dir
+/home/multiplier/Workflow/remote gamepad/pc-server/build/CMakeFiles/install/strip.dir
+/home/multiplier/Workflow/remote gamepad/pc-server/build/_deps/ixwebsocket-build/CMakeFiles/ixwebsocket.dir
+/home/multiplier/Workflow/remote gamepad/pc-server/build/_deps/ixwebsocket-build/CMakeFiles/edit_cache.dir
+/home/multiplier/Workflow/remote gamepad/pc-server/build/_deps/ixwebsocket-build/CMakeFiles/rebuild_cache.dir
+/home/multiplier/Workflow/remote gamepad/pc-server/build/_deps/ixwebsocket-build/CMakeFiles/list_install_components.dir
+/home/multiplier/Workflow/remote gamepad/pc-server/build/_deps/ixwebsocket-build/CMakeFiles/install.dir
+/home/multiplier/Workflow/remote gamepad/pc-server/build/_deps/ixwebsocket-build/CMakeFiles/install/local.dir
+/home/multiplier/Workflow/remote gamepad/pc-server/build/_deps/ixwebsocket-build/CMakeFiles/install/strip.dir

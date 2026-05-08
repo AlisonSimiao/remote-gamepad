@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/gamepad_server.dir/src/main.cpp.o CMakeFiles/gamepad_server.dir/src/websocket.cpp.o CMakeFiles/gamepad_server.dir/src/gamepad.cpp.o -o gamepad_server  -lSDL2 _deps/ixwebsocket-build/libixwebsocket.a /usr/lib/x86_64-linux-gnu/libz.so 
